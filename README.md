@@ -37,7 +37,7 @@ zip -r ../farm-csa.zip . -x '.git/*'
 
 In Ghost Admin, open Settings, Design, Change theme, upload `farm-csa.zip` and activate it. Then upload `routes.yaml` in Settings, Labs, Routes, so the blog lists at `/blog/` and the home page stays the theme's.
 
-Create one page per slug in Pages: `pricing`, `about`, `contact`. Each page wears its `page-<slug>.hbs` template; its title and meta description fill the page's own. Every service setting sits in Settings, Design, Theme settings. Write posts as usual: `index.hbs` lists them 6 a page and `post.hbs` shows one.
+Create one page per slug in Pages: `pricing`, `about`, `contact`. Each page wears its `page-<slug>.hbs` template; its title and meta description fill the page's own. Every service setting sits in Settings, Design, Theme settings. Write posts as usual: `index.hbs` lists them 6 a page and `post.hbs` shows one, each with the feature image and the alt text you give it.
 
 To check the theme against Ghost's rules, run gscan from the folder:
 
@@ -61,6 +61,8 @@ npx -y gscan@6 --v6 .
 - `/about/` About the farm
 - `/contact/` Write to the farm
 - `/blog/` Farm notes
+
+The pages show the email address support@dreamr.design: replace it with your own.
 
 ## Settings
 

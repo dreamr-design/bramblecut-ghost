@@ -12,7 +12,7 @@
           <li><a href="{{@site.url}}/"{{#is "home"}} aria-current="page"{{/is}}>Home</a></li>
           <li><a href="{{@site.url}}/pricing/"{{#is "page"}}{{#post}}{{#match slug "pricing"}} aria-current="page"{{/match}}{{/post}}{{/is}}>Shares &amp; pricing</a></li>
           <li><a href="{{@site.url}}/about/"{{#is "page"}}{{#post}}{{#match slug "about"}} aria-current="page"{{/match}}{{/post}}{{/is}}>About the farm</a></li>
-          <li><a href="{{@site.url}}/blog/"{{#is "index"}} aria-current="page"{{/is}}>Farm notes</a></li>
+          <li><a href="{{@site.url}}/blog/"{{#is "blog"}} aria-current="page"{{/is}}>Farm notes</a></li>
           <li><a href="{{@site.url}}/contact/"{{#is "page"}}{{#post}}{{#match slug "contact"}} aria-current="page"{{/match}}{{/post}}{{/is}}>Contact</a></li>
         </ul>
         <a class="btn btn--sm" href="{{@site.url}}/pricing/">Join the CSA</a>
