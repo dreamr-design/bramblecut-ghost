@@ -6,9 +6,9 @@
 
 <!-- theme:badges -->
 <p align="center">
-  <a href="https://dreamr-design.github.io/dreamr-web/themes/farm-csa/preview"><img src="https://img.shields.io/badge/demo-live-862612" alt="demo: live"></a>
-  <a href="https://github.com/dreamr-design/farm-csa-ghost"><img src="https://img.shields.io/badge/format-Ghost-862612" alt="format: Ghost"></a>
-  <img src="https://img.shields.io/badge/version-1.0.0-862612" alt="version: 1.0.0">
+  <a href="https://dreamr-design.github.io/dreamr-web/websites/bramblecut/preview"><img src="https://img.shields.io/badge/demo-live-862612" alt="demo: live"></a>
+  <a href="https://github.com/dreamr-design/bramblecut-ghost"><img src="https://img.shields.io/badge/format-Ghost-862612" alt="format: Ghost"></a>
+  <img src="https://img.shields.io/badge/version-0.1.0-862612" alt="version: 0.1.0">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-free-862612" alt="license: free"></a>
   <a href="https://dreamr-design.github.io/dreamr-web"><img src="https://img.shields.io/badge/more%20themes-Dreamr-862612" alt="more themes: Dreamr"></a>
 </p>
@@ -16,9 +16,9 @@
 
 Bramblecut Farm, a fictional five-person certified organic vegetable farm on 22 acres of Driftless hillside near Viroqua, Wisconsin. It sells a twenty-week CSA (the Stand Card, Half, Full and Kitchen shares, with pay-in-4 and sliding-scale options), runs an honor-box farm stand, and hosts four farm dinners a year at one long table in the squash field. The whole site is dressed as seed packets and produce crates, printed in two inks on kraft.
 
-Live demo: https://dreamr-design.github.io/dreamr-web/themes/farm-csa/preview
+Live demo: https://dreamr-design.github.io/dreamr-web/websites/bramblecut/preview
 
-Source repo: https://github.com/dreamr-design/farm-csa-ghost
+Source repo: https://github.com/dreamr-design/bramblecut-ghost
 
 <!-- theme:callout -->
 
@@ -32,10 +32,10 @@ Source repo: https://github.com/dreamr-design/farm-csa-ghost
 Zip the theme folder from inside it:
 
 ```
-zip -r ../farm-csa.zip . -x '.git/*'
+zip -r ../bramblecut.zip . -x '.git/*'
 ```
 
-In Ghost Admin, open Settings, Design, Change theme, upload `farm-csa.zip` and activate it. Then upload `routes.yaml` in Settings, Labs, Routes, so the blog lists at `/blog/` and the home page stays the theme's.
+In Ghost Admin, open Settings, Design, Change theme, upload `bramblecut.zip` and activate it. Then upload `routes.yaml` in Settings, Labs, Routes, so the blog lists at `/blog/` and the home page stays the theme's.
 
 Create one page per slug in Pages: `pricing`, `about`, `contact`. Each page wears its `page-<slug>.hbs` template; its title and meta description fill the page's own. Every service setting sits in Settings, Design, Theme settings. Write posts as usual: `index.hbs` lists them 6 a page and `post.hbs` shows one, each with the feature image and the alt text you give it.
 
